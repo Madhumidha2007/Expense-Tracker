@@ -1,0 +1,21 @@
+body{
+font-family: Arial;
+text-align:center;
+background:#f4f4f4;
+}
+
+input{
+padding:10px;
+margin:5px;
+}
+
+button{
+padding:10px;
+background:green;
+color:white;
+border:none;
+}
+
+ul{
+list-style:none;
+}
